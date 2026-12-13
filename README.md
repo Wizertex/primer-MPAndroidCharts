@@ -2,6 +2,8 @@
 
 Za vizualizacijo podatkov v mobilni aplikaciji Android sem izbral odprtokodno knjižnico MPAndroidChart. Knjižnica omogoča enostavno, hitro in visoko prilagodljivo izrisovanje različnih vrst grafov (črtni, stolpični, tortni...) neposredno v uporabniškem vmesniku Androida. Ker standardni Android SDK ne ponuja vgrajenih naprednih komponent za izris grafov, je uporaba knjižnice najbolj smiselna rešitev za pregledno predstavitev podatkov uporabniku.
 
+Povezava do repozitorija: https://github.com/philjay/mpandroidchart
+
 ### Prednosti
 - širok nabor grafov (črtni, stolpični, tortni, "svečni", "radar"...)
 - interaktivnost (zoom, panning, highlighting)
@@ -53,8 +55,27 @@ Na dan 13. 12. 2026 je navedenih 68 sodelavcev repozitorija (contributors), zadn
 - Volitve: število glasov ZA/PROTI s tortnim diagramom
 - Vrednost neke valute: s črtnim diagramom
 - Temperatura v stanovanju čez dan: s črtim diagramom (npr. koleracija z zunanjo temperaturo)
-- Trgovanje na borzi: graf s svčeniki (candlestick chart):
+- Trgovanje na borzi: graf s svečniki (candlestick chart):
   - cena ob začetku trgovanja
   - cena ob koncu trgovanja
   - najnižja cena v tem dnevu
   - najvišja cena v tem dnevu
+
+### Prikazani scenariji v aplikaciji (Android Empty Views Activity)
+
+## Primeri delovanja
+
+### 1. Finance (Stolpični graf)
+![Finance](readme_images/finance.jpg)
+
+### 2. Volitve (Tortni diagram)
+![Volitve](readme_images/volitve.jpg)
+
+### 3. Valuta (Črtni graf)
+![Valuta](readme_images/valuta.jpg)
+
+### 4. Temperatura (Dvojni črtni graf)
+![Temperatura](readme_images/temperatura.jpg)
+
+### 5. Borza (Graf svečnikov)
+![Borza](readme_images/delnica.jpg)
