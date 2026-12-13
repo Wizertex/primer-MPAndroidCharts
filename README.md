@@ -47,6 +47,8 @@ V kontekstu izrisa 10.000 oz. 50.000 točk s črtnim in stolpičnim diagramom je
 Prostorska zahtevnost:
 - vsaka točka je shranjena v seznamu (naraščanje je linearno)
 
+Več: https://github.com/PhilJay/MPAndroidChart/blob/master/MPChartLib/src/main/kotlin/com/github/mikephil/charting/data/DataSet.kt
+
 ### Vzdrževanje
 Na dan 13. 12. 2026 je navedenih 68 sodelavcev repozitorija (contributors), zadnji commit pa je bil izveden pred 2 mesecema.
 
@@ -61,7 +63,11 @@ Na dan 13. 12. 2026 je navedenih 68 sodelavcev repozitorija (contributors), zadn
   - najnižja cena v tem dnevu
   - najvišja cena v tem dnevu
 
-### Prikazani scenariji v aplikaciji (Android Empty Views Activity)
+## Navodila za uporabo
+
+Prenesti projekt, odpreti v Android Studio in sinhronizirati Gradle.
+
+Po zagonu aplikacije lahko med različnimi grafi preklapljamo z izbiro grafa s pritiskom na gumb na vrhu zaslona.
 
 ## Primeri delovanja
 
@@ -79,3 +85,7 @@ Na dan 13. 12. 2026 je navedenih 68 sodelavcev repozitorija (contributors), zadn
 
 ### 5. Borza (Graf svečnikov)
 ![Borza](readme_images/delnica.jpg)
+
+## Primeri izjem
+- Ne podamo podatkov (prazen seznam podatkov)
+- Združevanje stolpcev (klic groupBars z manj kot dvema nizoma podatkov)
