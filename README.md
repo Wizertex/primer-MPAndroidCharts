@@ -89,3 +89,4 @@ Po zagonu aplikacije lahko med različnimi grafi preklapljamo z izbiro grafa s p
 ## Primeri izjem
 - Ne podamo podatkov (prazen seznam podatkov)
 - Združevanje stolpcev (klic groupBars z manj kot dvema nizoma podatkov)
+- V primeru, da podamo seznam, kjer Entry-ji niso sortirani po x-u, to privede do napačnega binarnega sortiranja
