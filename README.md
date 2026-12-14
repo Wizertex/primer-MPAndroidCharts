@@ -5,7 +5,7 @@ Za vizualizacijo podatkov v mobilni aplikaciji Android sem izbral odprtokodno kn
 Povezava do repozitorija: https://github.com/philjay/mpandroidchart
 
 ### Prednosti
-- širok nabor grafov (črtni, stolpični, tortni, "svečni", "radar"...)
+- širok nabor grafov (črtni, stolpični, tortni, "svečnik", "radar"...)
 - interaktivnost (zoom, panning, highlighting)
 - določanje stilov (osi, legende, barve...)
 - zmogljivost (avtor navaja, da se 30.000 točk izrisuje brez težav)
@@ -85,6 +85,11 @@ Po zagonu aplikacije lahko med različnimi grafi preklapljamo z izbiro grafa s p
 
 ### 5. Borza (Graf svečnikov)
 ![Borza](readme_images/delnica.jpg)
+
+## Uporaba knjižnice pri nalogi iz vaj
+V nadaljevanju je prikazan primer uporabe knjižnice pri 1. sklopu vaj pri tem predmetu. Gre za prikaz grafa, ki za podatke uporablja analitiko, pri kateri smo zbirali podatke o številu odpiranj posamezne od treh aktivnosti.
+
+![Analitika](readme_images/analitika.jpg)
 
 ## Primeri izjem
 - Ne podamo podatkov (prazen seznam podatkov)
